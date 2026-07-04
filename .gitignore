@@ -1,0 +1,16 @@
+# System
+.DS_Store
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Media outputs
+MEDIA/output/*
+assets/exports/*
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
